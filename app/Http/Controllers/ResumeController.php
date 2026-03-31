@@ -76,7 +76,7 @@ class ResumeController extends Controller
 
     public function analysis(Resume $resume)
     {
-        Gate::authorize('view', $resume);
+        // Gate::authorize('view', $resume);
 
         if (! $resume->isReady()) {
             return redirect()->route('resume.status', $resume);
